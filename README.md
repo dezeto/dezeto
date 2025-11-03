@@ -41,14 +41,6 @@ me := Developer{
 
 ---
 
-## 💡 Philosophy
-
-> **Before:** Lost money trying to time markets  
-> **Now:** Build things, deploy with confidence  
-> **Lesson:** Better at debugging code than picking stocks
-
----
-
 ## 📫 Connect
 
 💼 [LinkedIn](https://www.linkedin.com/in/adrianwijaya/) • 📧 wijayaxadrian@gmail.com
